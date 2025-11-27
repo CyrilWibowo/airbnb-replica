@@ -1,0 +1,174 @@
+.container {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+h2 {
+  margin: 0;
+  flex-grow: 3;
+  padding-left: 20%;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+h3:hover {
+  cursor: pointer;
+}
+
+.createListingButton {
+  width: 8rem;
+  padding: 0.5rem 0.75rem;
+  background-color: #646cff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  flex-grow: 0.5;
+}
+
+.topContainer {
+  display: flex;
+  flex-direction: row;
+  padding: 1rem 0.5rem;
+  align-items: center;
+}
+
+.createListingButton:hover {
+  background-color: #0056b3;
+}
+
+.error {
+  color: red;
+  margin-bottom: 1rem;
+}
+
+.empty {
+  font-style: italic;
+  color: #666;
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.listingsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+}
+
+.thumbnail {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.details {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.details h3 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.details p {
+  margin: 0;
+  color: #555;
+}
+
+.editButton {
+  align-self: flex-start;
+  background-color: #fac338;
+  color: white;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.9rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.editButton:hover {
+  background-color: #1e7e34;
+}
+
+.buttonGroup {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 0.5rem;
+}
+
+.publishButton {
+  align-self: flex-start;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.9rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.publishButton:hover {
+  background-color: #218838;
+}
+
+.publishedBadge {
+  padding: 0.4rem 0.8rem;
+  background-color: #e8f5e9;
+  color: #2e7d32;
+  font-size: 0.85rem;
+  border-radius: 4px;
+  font-weight: 500;
+  border: 1px solid #c8e6c9;
+}
+
+.bookingsButton {
+  align-self: flex-start;
+  background-color: #2196f3;
+  color: white;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.9rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.bookingsButton:hover {
+  background-color: #1976d2;
+}
+
+.unpublishButton {
+  align-self: flex-start;
+  background-color: #ff6b6b;
+  color: white;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.9rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.unpublishButton:hover {
+  background-color: #ee5a52;
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Hotel1",
+  "address": "Sydney",
+  "price": "500",
+  "thumbnail": "https://www.youtube.com/watch?v=sSo2b4y5nnA",
+  "metadata": {
+    "propertyType": "Villa",
+    "bathrooms": "3",
+    "bedrooms": [
+      { "beds": "1", "type": "King" },
+      { "beds": "2", "type": "Queen" },
+      { "beds": "2", "type": "Single" }
+    ],
+    "amenities": "Good Hotel",
+    "images": [
+      "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=800",
+      "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800"
+    ]
+  }
+}

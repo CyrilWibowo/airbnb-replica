@@ -1,0 +1,115 @@
+.container {
+  padding: 2rem 0;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.listingCard {
+  margin-bottom: 2rem;
+  background-color: #f8f9fa;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.statCard {
+  text-align: center;
+}
+
+.statIcon {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+.statValue {
+  font-weight: 600;
+  margin: 0.5rem 0;
+}
+
+.section {
+  margin-bottom: 2rem;
+}
+
+.bookingCard {
+  background-color: #fff9e6;
+  border-left: 4px solid #ffa726;
+}
+
+.bookingHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.bookingOwner {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.bookingActions {
+  display: flex;
+  gap: 0.75rem;
+  flex-shrink: 0;
+}
+
+.historyCard {
+  background-color: #f8f9fa;
+}
+
+.historyItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.historyDetails {
+  flex: 1;
+}
+
+.emptyMessage {
+  text-align: center;
+  padding: 2rem;
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .statsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .bookingHeader {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .bookingActions {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .bookingActions button {
+    width: 100%;
+  }
+
+  .historyItem {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
